@@ -22,13 +22,23 @@
   <meta name="twitter:image" content="https://psc-edge.github.io/logo.png">
 
   <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P85RV5LQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P85RV5LQ');</script>
   <!-- End Google Tag Manager -->
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1194242613275589');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=Anek+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -81,6 +91,12 @@
   </style>
 </head>
 <body class="font-sans text-white antialiased selection:bg-y selection:text-ink">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P85RV5LQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <!-- Meta Pixel (noscript) -->
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1194242613275589&ev=PageView&noscript=1"></noscript>
+  <!-- End Meta Pixel (noscript) -->
 
   <header class="sticky z-50 border-b border-ash bg-ink/90 backdrop-blur" style="top: env(safe-area-inset-top, 0px)">
     <div class="brandline" aria-hidden="true"><span></span></div>
@@ -483,6 +499,13 @@
     });
     window.addEventListener('resize', function () { if (!lb.classList.contains('hidden')) apply(); });
   })();
+</script>
+<script>
+  // Meta Pixel: record a "Lead" when someone taps any WhatsApp button or link
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (a && window.fbq) { fbq('track', 'Lead'); }
+  });
 </script>
 </body>
 </html>
